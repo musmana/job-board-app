@@ -1,0 +1,28 @@
+.job-list {
+  padding: 1rem 0;
+}
+
+.job-list-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.job-list-header h2 {
+  color: #374151;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.jobs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+@media (max-width: 768px) {
+  .jobs-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
